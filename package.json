@@ -1,0 +1,17 @@
+{
+  "name": "threelinks-recreation",
+  "version": "1.0.0",
+  "description": "Recreation calendar, activity benefits guide, and volunteer log for Three Links Care Centre",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node server.js --reset-demo"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^1.15.0"
+  }
+}

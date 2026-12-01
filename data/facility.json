@@ -1,0 +1,16 @@
+{
+  "org": "Three Links Care Society",
+  "centre": "Three Links Care Centre",
+  "tagline": "Dignified Care That Honours A Lifetime.",
+  "about": "Three Links provides residential care and independent living to seniors in Vancouver's Renfrew-Collingwood neighbourhood, and has served the community since 1979. The name comes from the society's service club roots and its three core values: friendship, love and truth.",
+  "recreation": "The Recreation Department at Three Links Care Centre ensures all residents are offered appropriate and fulfilling daily activities, which encourage socialization, growth and achievement. Monthly outings use a customized bus for residents.",
+  "units": ["Whiting", "Rebekah", "Kinney"],
+  "address": "2934 E 22nd Avenue, Vancouver, BC V5M 2Y4",
+  "phone": "604-434-7211",
+  "chargeNurse": "604-434-7211 ext. 658",
+  "email": "info@threelinks.com",
+  "website": "https://www.threelinks.com/",
+  "volunteerUrl": "https://www.threelinks.com/contact-us/volunteer/",
+  "volunteerInfo": "Volunteers apply through the online form on the Three Links website (or a printable PDF form), must be 16 or older, and should allow at least a week for a response. Volunteer social visitors visit residents several times a week.",
+  "familyInfo": "Many special events are open to family members, and there are monthly family events and a Family Advisory Committee."
+}

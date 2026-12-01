@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#007fc7">
+  <meta name="description" content="Recreation activities, calendar and volunteer hub for Three Links Care Centre, Vancouver.">
+  <title>Recreation &amp; Activities · Three Links Care Society</title>
+  <link rel="icon" type="image/png" href="/brand/rings.png">
+  <link rel="apple-touch-icon" href="/brand/rings.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="utility">
+    <div class="wrap utility-inner">
+      <span class="utility-contact"><a href="tel:6044347211">📞 604-434-7211</a><span class="hide-sm"> · 2934 E 22nd Avenue, Vancouver</span></span>
+      <span class="utility-tag hide-sm">Dignified Care That Honours A Lifetime</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#/" aria-label="Three Links Care Society Recreation home">
+        <img src="/brand/rings.png" alt="" width="78" height="33">
+        <span class="brand-text">
+          <span class="brand-name">Three Links Care Society</span>
+          <span class="brand-sub">Recreation &amp; Activities</span>
+        </span>
+      </a>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/calendar" data-nav="calendar">Calendar</a>
+        <a href="#/guide" data-nav="guide">Activity Guide</a>
+        <a href="#/log" data-nav="log">Volunteer Log</a>
+        <span id="auth-slot" class="auth-slot"></span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <div class="footer-brand"><img src="/brand/rings.png" alt="" width="70" height="30"><span>Three Links Care Society</span></div>
+        <p class="footer-tag">Dignified Care That Honours A Lifetime.</p>
+        <p class="footer-small">Friendship · Love · Truth. Serving Vancouver's Renfrew-Collingwood community since 1979.</p>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <p>Three Links Care Centre<br>2934 E 22nd Avenue<br>Vancouver, BC V5M 2Y4</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p><a href="tel:6044347211">604-434-7211</a><br><a href="mailto:info@threelinks.com">info@threelinks.com</a><br><a href="https://www.threelinks.com/" target="_blank" rel="noopener">threelinks.com ↗</a></p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <p><a href="#/calendar">Activity Calendar</a><br><a href="#/guide">Activity Guide</a><br><a href="https://www.threelinks.com/contact-us/volunteer/" target="_blank" rel="noopener">Become a Volunteer ↗</a></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© Three Links Care Society · Recreation Department</span>
+      <span id="demo-note"></span>
+    </div>
+  </footer>
+
+  <!-- Chat assistant -->
+  <div class="chat" id="chat">
+    <button class="chat-launcher" id="chat-launcher" aria-expanded="false" aria-controls="chat-panel">
+      <span class="chat-launcher-icon" aria-hidden="true">💬</span>
+      <span class="chat-launcher-label">Ask us anything</span>
+    </button>
+    <section class="chat-panel" id="chat-panel" role="dialog" aria-label="Three Links assistant" hidden>
+      <header class="chat-head">
+        <button class="chat-min" id="chat-close" aria-label="Close chat">–</button>
+        <div class="chat-avatar"><img src="/brand/rings.png" alt=""></div>
+        <h2>Three Links Recreation</h2>
+        <p>Ask about activities, times &amp; benefits</p>
+      </header>
+      <div class="chat-log" id="chat-log" aria-live="polite"></div>
+      <form class="chat-form" id="chat-form" autocomplete="off">
+        <input id="chat-input" placeholder="Ask a question…" aria-label="Your question" maxlength="500">
+        <button aria-label="Send" class="chat-send">➤</button>
+      </form>
+    </section>
+  </div>
+
+  <dialog id="modal" aria-labelledby="modal-title"><div id="modal-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

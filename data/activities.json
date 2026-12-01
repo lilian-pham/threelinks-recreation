@@ -1,0 +1,571 @@
+{
+  "sources": {
+    "who-pa": {
+      "title": "Physical activity (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+    },
+    "cochrane-falls": {
+      "title": "Exercise for preventing falls in older people living in the community",
+      "publisher": "Cochrane Database of Systematic Reviews, 2019",
+      "url": "https://doi.org/10.1002/14651858.CD012424.pub2"
+    },
+    "cochrane-exercise-dementia": {
+      "title": "Exercise programs for people with dementia",
+      "publisher": "Cochrane Database of Systematic Reviews, 2015",
+      "url": "https://doi.org/10.1002/14651858.CD006489.pub4"
+    },
+    "cochrane-music": {
+      "title": "Music-based therapeutic interventions for people with dementia",
+      "publisher": "Cochrane Database of Systematic Reviews, 2018",
+      "url": "https://doi.org/10.1002/14651858.CD003477.pub4"
+    },
+    "cochrane-art": {
+      "title": "Art therapy for people with dementia",
+      "publisher": "Cochrane Database of Systematic Reviews, 2018",
+      "url": "https://doi.org/10.1002/14651858.CD011073.pub2"
+    },
+    "cochrane-reminiscence": {
+      "title": "Reminiscence therapy for dementia",
+      "publisher": "Cochrane Database of Systematic Reviews, 2018",
+      "url": "https://doi.org/10.1002/14651858.CD001120.pub3"
+    },
+    "cochrane-cst": {
+      "title": "Cognitive stimulation to improve cognitive functioning in people with dementia",
+      "publisher": "Cochrane Database of Systematic Reviews, 2012",
+      "url": "https://doi.org/10.1002/14651858.CD005562.pub2"
+    },
+    "nasem-loneliness": {
+      "title": "Social Isolation and Loneliness in Older Adults: Opportunities for the Health Care System",
+      "publisher": "National Academies of Sciences, Engineering, and Medicine, 2020",
+      "url": "https://doi.org/10.17226/25663"
+    },
+    "holt-lunstad": {
+      "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+      "publisher": "PLoS Medicine, 2010 (Holt-Lunstad, Smith & Layton)",
+      "url": "https://doi.org/10.1371/journal.pmed.1000316"
+    },
+    "who-loneliness": {
+      "title": "Social isolation and loneliness",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/teams/social-determinants-of-health/demographic-change-and-healthy-ageing/social-isolation-and-loneliness"
+    },
+    "cochrane-snoezelen": {
+      "title": "Snoezelen (multisensory stimulation) for dementia",
+      "publisher": "Cochrane Database of Systematic Reviews, 2002",
+      "url": "https://doi.org/10.1002/14651858.CD003152"
+    },
+    "cochrane-touch": {
+      "title": "Massage and touch for dementia",
+      "publisher": "Cochrane Database of Systematic Reviews, 2006",
+      "url": "https://doi.org/10.1002/14651858.CD004989.pub2"
+    },
+    "koenig-spirituality": {
+      "title": "Religion, Spirituality, and Health: The Research and Clinical Implications",
+      "publisher": "ISRN Psychiatry, 2012 (Koenig)",
+      "url": "https://doi.org/10.5402/2012/278730"
+    },
+    "bingo-study": {
+      "title": "Bingo! Externally supported performance intervention for deficient visual search in normal aging, Parkinson's disease, and Alzheimer's disease",
+      "publisher": "Aging, Neuropsychology, and Cognition, 2012 (Laudate et al.)",
+      "url": "https://doi.org/10.1080/13825585.2011.621930"
+    }
+  },
+  "categories": {
+    "move": {
+      "label": "Move",
+      "color": "#13866f"
+    },
+    "mind": {
+      "label": "Mind",
+      "color": "#4256c9"
+    },
+    "create": {
+      "label": "Create",
+      "color": "#a8418f"
+    },
+    "music": {
+      "label": "Music",
+      "color": "#d9622b"
+    },
+    "connect": {
+      "label": "Connect",
+      "color": "#c48210"
+    },
+    "senses": {
+      "label": "Senses",
+      "color": "#0b93b5"
+    },
+    "spirit": {
+      "label": "Spirit",
+      "color": "#6f5f4c"
+    }
+  },
+  "activities": [
+    {
+      "key": "chair-exercise",
+      "name": "Chair Exercises & Tai Chi",
+      "icon": "🪑",
+      "category": "move",
+      "keywords": [
+        "chair exercise",
+        "tai chi"
+      ],
+      "summary": "Gentle, seated strength and stretching that keeps residents moving safely.",
+      "whatHappens": "A leader guides the group through arm, leg, and breathing movements from a sturdy chair, often to music. Everyone works at their own pace, and no one has to stand.",
+      "benefits": [
+        "Keeps up muscle strength and joint range of motion needed for daily tasks like dressing and getting out of bed",
+        "Exercise programs that include balance and strength work lower the rate of falls in older adults",
+        "For people living with dementia, exercise programs may help them keep doing everyday activities on their own",
+        "A predictable morning routine that starts the day with energy and company"
+      ],
+      "familyTip": "Ask which move was the hardest today, or try a few seated stretches together during your next visit.",
+      "sources": [
+        "cochrane-falls",
+        "cochrane-exercise-dementia",
+        "who-pa"
+      ]
+    },
+    {
+      "key": "active-games",
+      "name": "Noodle Exercises & Active Games",
+      "icon": "🏃",
+      "category": "move",
+      "keywords": [
+        "noodle",
+        "active games",
+        "basketball pong"
+      ],
+      "summary": "Playful movement using pool noodles, balloons, and soft balls.",
+      "whatHappens": "Residents tap balloons, pass balls, and follow movement games using foam pool noodles. It is exercise that feels like play.",
+      "benefits": [
+        "Builds coordination and reaction time through reaching, tapping, and tracking moving objects",
+        "Improves upper-body strength and shoulder mobility",
+        "Laughter and friendly competition make the group more social",
+        "Regular physical activity is linked to better mood and lower risk of many chronic conditions"
+      ],
+      "familyTip": "Bring a beach ball or balloon to a visit. Even a gentle game of catch counts!",
+      "sources": [
+        "who-pa",
+        "cochrane-falls"
+      ]
+    },
+    {
+      "key": "target-games",
+      "name": "Bowling, Bocce, Golf & Table Games",
+      "icon": "🎳",
+      "category": "move",
+      "keywords": [
+        "bowling",
+        "bocce",
+        "golf",
+        "hole in one",
+        "shuffle board",
+        "shuffleboard",
+        "ping pong"
+      ],
+      "summary": "Indoor versions of classic sports: bowling, bocce, putting golf, shuffleboard, and ping pong.",
+      "whatHappens": "Residents take turns aiming and rolling, putting, or sliding, adapted so they can play seated or standing with support. Scores are optional, but cheering is encouraged.",
+      "benefits": [
+        "Practises hand-eye coordination, aiming, and controlled arm movement",
+        "Standing turns (with support) give residents a chance to work on balance and weight shifting",
+        "Taking turns and keeping score keeps attention, memory, and counting skills active",
+        "Familiar games many residents played earlier in life, which builds confidence"
+      ],
+      "familyTip": "Ask about their best shot of the week. Many residents have great stories about the bowling leagues they played in.",
+      "sources": [
+        "cochrane-falls",
+        "who-pa"
+      ]
+    },
+    {
+      "key": "music",
+      "name": "Live Music (Piano, Guitar & Entertainers)",
+      "icon": "🎹",
+      "category": "music",
+      "keywords": [
+        "piano",
+        "guitar",
+        "music with",
+        "music around",
+        "entertainment",
+        "chime",
+        "choir",
+        "concert"
+      ],
+      "summary": "Visiting and staff musicians play live, often with requests and sing-alongs.",
+      "whatHappens": "Musicians perform familiar songs and take requests. Residents listen, sing, clap, or tap along. Live music brings even quieter residents into the room.",
+      "benefits": [
+        "Music-based programs for people with dementia probably reduce depressive symptoms and may improve overall behaviour and emotional well-being",
+        "Familiar songs can bring back memories and conversation, even when other recall is hard",
+        "Singing supports breathing, voice, and social connection",
+        "A shared, enjoyable experience that is easy to join at any ability level"
+      ],
+      "familyTip": "Share your loved one's favourite songs or artists with the recreation team so they can be requested.",
+      "sources": [
+        "cochrane-music"
+      ]
+    },
+    {
+      "key": "java-music-club",
+      "name": "Java Music Club",
+      "icon": "☕",
+      "category": "music",
+      "keywords": [
+        "java music"
+      ],
+      "summary": "A peer-support circle that combines music, readings, and conversation.",
+      "whatHappens": "Residents gather in a small circle, listen to a themed song or reading, and share their thoughts and memories with each other. The focus is on residents supporting one another.",
+      "benefits": [
+        "Gives residents a chance to support each other, which builds a sense of purpose and belonging",
+        "Music and themed prompts make it easier to start talking",
+        "Small-group social connection helps prevent loneliness, which is linked to poorer health outcomes"
+      ],
+      "familyTip": "Ask what theme the group talked about. It is a great conversation starter.",
+      "sources": [
+        "cochrane-music",
+        "nasem-loneliness"
+      ]
+    },
+    {
+      "key": "singing",
+      "name": "3Links Idol (Karaoke & Singing)",
+      "icon": "🎤",
+      "category": "music",
+      "keywords": [
+        "idol",
+        "karaoke",
+        "sing-along",
+        "singing"
+      ],
+      "summary": "Resident karaoke and sing-along performances, with an audience that cheers everyone on.",
+      "whatHappens": "Residents choose songs and perform solo, in duets, or as a group sing-along, with lyrics on screen. Applause is guaranteed.",
+      "benefits": [
+        "Singing engages memory, language, and breathing all at once",
+        "Performing and being applauded builds confidence and self-esteem",
+        "Music-based activities may improve emotional well-being and reduce depressive symptoms"
+      ],
+      "familyTip": "Ask what song they performed, or what they would sing next time!",
+      "sources": [
+        "cochrane-music"
+      ]
+    },
+    {
+      "key": "art-therapy",
+      "name": "Art Therapy",
+      "icon": "🎨",
+      "category": "create",
+      "keywords": [
+        "art therapy"
+      ],
+      "summary": "Guided creative art sessions focused on expression, not the finished product.",
+      "whatHappens": "An art facilitator guides residents through painting, drawing, or collage. The process matters more than the result, and every piece is welcome.",
+      "benefits": [
+        "Offers a way to express feelings that may be hard to put into words",
+        "Fine motor work (holding a brush, choosing colours) supports hand dexterity",
+        "Gives a sense of accomplishment and identity as a creator",
+        "Research evidence on art therapy for dementia is still limited, but it is widely valued for engagement and enjoyment"
+      ],
+      "familyTip": "Ask to see their latest artwork, and consider framing a favourite for their room.",
+      "sources": [
+        "cochrane-art"
+      ]
+    },
+    {
+      "key": "crafts",
+      "name": "Puzzles, Crafts & Painting",
+      "icon": "🧩",
+      "category": "create",
+      "keywords": [
+        "puzzle",
+        "craft",
+        "painting",
+        "arts and"
+      ],
+      "summary": "Relaxed table time with jigsaw puzzles, seasonal crafts, and painting.",
+      "whatHappens": "Residents work on group jigsaws, seasonal decorations, and painting projects at their own pace, with volunteers helping as needed.",
+      "benefits": [
+        "Puzzles exercise visual-spatial skills, attention, and problem solving",
+        "Crafting supports fine motor skills and hand strength",
+        "Working on a shared project builds friendships at the table",
+        "Mentally stimulating group activities are linked to benefits in thinking skills for people with mild to moderate dementia"
+      ],
+      "familyTip": "Puzzles make a wonderful gift. Ask the team which piece counts work best for your loved one.",
+      "sources": [
+        "cochrane-cst"
+      ]
+    },
+    {
+      "key": "reminiscence",
+      "name": "Discuss & Recall",
+      "icon": "📷",
+      "category": "mind",
+      "keywords": [
+        "discuss and recall",
+        "recall",
+        "reminisc"
+      ],
+      "summary": "Group conversation about life experiences, prompted by photos, objects, and themes.",
+      "whatHappens": "A leader brings a theme such as 'first jobs', 'school days', or 'favourite holidays', with photos or objects to pass around, and residents share their stories.",
+      "benefits": [
+        "Reminiscence therapy may improve quality of life, mood, and communication for people living with dementia, especially in care homes",
+        "Honours each person's life story and identity",
+        "Older long-term memories are often better kept than recent ones, so residents can take part with confidence"
+      ],
+      "familyTip": "Bring old photos to a visit. You may hear stories you have never heard before!",
+      "sources": [
+        "cochrane-reminiscence"
+      ]
+    },
+    {
+      "key": "trivia",
+      "name": "Trivia & Word Games",
+      "icon": "💡",
+      "category": "mind",
+      "keywords": [
+        "trivia",
+        "word game"
+      ],
+      "summary": "Team trivia, word puzzles, and fill-in-the-blank games.",
+      "whatHappens": "Residents answer trivia questions, finish famous sayings, and solve word scrambles together, usually as a friendly group effort.",
+      "benefits": [
+        "Cognitive stimulation, meaning engaging group activities that make people think, is linked to improved memory and thinking scores in people with mild to moderate dementia",
+        "Keeps language and word-finding skills active",
+        "Team play encourages conversation and laughter"
+      ],
+      "familyTip": "Try a crossword or word search together during your visit.",
+      "sources": [
+        "cochrane-cst"
+      ]
+    },
+    {
+      "key": "bingo",
+      "name": "Bingo",
+      "icon": "🔢",
+      "category": "mind",
+      "keywords": [
+        "bingo"
+      ],
+      "summary": "Prize Bingo and 5-Card Bingo, a resident favourite.",
+      "whatHappens": "Numbers are called in a clear voice and shown on a board. Large-print cards and volunteer helpers make sure everyone can play. Winners pick a prize!",
+      "benefits": [
+        "Practises visual searching, listening, attention, and processing speed",
+        "Large, high-contrast bingo cards have been shown to improve performance in people with Alzheimer's or Parkinson's disease, which is why these games are designed to be accessible",
+        "Playing several cards at once (5-Card Bingo) adds a bigger memory and attention challenge",
+        "A lively social event that many residents look forward to all week"
+      ],
+      "familyTip": "Small prizes are always appreciated. Ask the recreation team about donating.",
+      "sources": [
+        "bingo-study",
+        "cochrane-cst"
+      ]
+    },
+    {
+      "key": "sensory",
+      "name": "Sensory Station",
+      "icon": "🌿",
+      "category": "senses",
+      "keywords": [
+        "sensory"
+      ],
+      "summary": "Calming sensory activities using textures, scents, sounds, and lights.",
+      "whatHappens": "Residents explore fabrics, scented items, soft lights, and soothing sounds. It is especially helpful for residents who find group activities overwhelming or have advanced dementia.",
+      "benefits": [
+        "Gives meaningful engagement to residents who may not be able to join word-based or fast-paced activities",
+        "Can provide calm and comfort, and may ease agitation in the moment",
+        "Honest note: research on multisensory stimulation shows short-term benefits during the session, but long-term effects have not been proven"
+      ],
+      "familyTip": "Familiar textures or scents from home (a favourite blanket, hand lotion) can be comforting. Ask staff what is appropriate.",
+      "sources": [
+        "cochrane-snoezelen"
+      ]
+    },
+    {
+      "key": "hand-care",
+      "name": "Warm Hands & Manicure",
+      "icon": "💅",
+      "category": "senses",
+      "keywords": [
+        "warm hands",
+        "manicure",
+        "hand massage"
+      ],
+      "summary": "Warm towels, hand massage, and nail care for comfort and dignity.",
+      "whatHappens": "Volunteers and staff offer warm hand soaks, gentle hand massage with lotion, and nail painting or care.",
+      "benefits": [
+        "Gentle touch and hand massage may help reduce agitation and support relaxation",
+        "Personal grooming supports dignity, self-image, and feeling cared for",
+        "One-on-one time naturally encourages conversation"
+      ],
+      "familyTip": "Ask about their favourite nail colour. A new bottle of polish makes a thoughtful gift.",
+      "sources": [
+        "cochrane-touch"
+      ]
+    },
+    {
+      "key": "tea-social",
+      "name": "Tea Social & Coffee Corner",
+      "icon": "🫖",
+      "category": "connect",
+      "keywords": [
+        "tea social",
+        "coffee corner",
+        "birthday social",
+        "social with"
+      ],
+      "summary": "A daily gathering over tea, coffee, and snacks, plus monthly birthday celebrations.",
+      "whatHappens": "Residents gather in the lounge for a warm drink, a snack, and conversation. Monthly birthday socials celebrate residents with music and cake.",
+      "benefits": [
+        "Daily social contact helps protect against loneliness and isolation",
+        "Strong social relationships are associated with a meaningfully higher likelihood of survival, comparable to well-known health factors like quitting smoking",
+        "A familiar daily ritual that adds structure and something to look forward to",
+        "Encourages fluids, which helps with hydration"
+      ],
+      "familyTip": "Tea time (around 2:30 pm) is a lovely time to visit and join in.",
+      "sources": [
+        "holt-lunstad",
+        "nasem-loneliness",
+        "who-loneliness"
+      ]
+    },
+    {
+      "key": "one-to-one",
+      "name": "One-to-One Visits",
+      "icon": "🤝",
+      "category": "connect",
+      "keywords": [
+        "one to one",
+        "one-to-one",
+        "1:1",
+        "friendly visit"
+      ],
+      "summary": "Personal visits from staff and volunteers for residents who prefer quiet time or stay in their rooms.",
+      "whatHappens": "A volunteer or staff member spends time with one resident, chatting, reading aloud, looking at photos, playing cards, or simply keeping company.",
+      "benefits": [
+        "Reaches residents who cannot or prefer not to join group activities",
+        "Social isolation and loneliness in older adults are linked to higher risks of depression, dementia, heart disease, and early death",
+        "Personal attention helps volunteers and staff notice changes in mood or well-being early"
+      ],
+      "familyTip": "Tell the recreation team about your loved one's interests, hobbies, and life story so visits can be personal.",
+      "sources": [
+        "nasem-loneliness",
+        "holt-lunstad",
+        "who-loneliness"
+      ]
+    },
+    {
+      "key": "movie",
+      "name": "Movie Matinee",
+      "icon": "🎬",
+      "category": "connect",
+      "keywords": [
+        "movie",
+        "matinee",
+        "film"
+      ],
+      "summary": "Classic films and favourites on the big screen, with popcorn.",
+      "whatHappens": "Residents watch a film together, often a classic from their younger years, with snacks and a chance to chat about it afterwards.",
+      "benefits": [
+        "A relaxing shared experience that brings residents together",
+        "Classic films can spark memories and conversation",
+        "Talking about the film afterwards encourages social connection"
+      ],
+      "familyTip": "Suggest a favourite film to the recreation team!",
+      "sources": [
+        "nasem-loneliness",
+        "cochrane-reminiscence"
+      ]
+    },
+    {
+      "key": "cooking",
+      "name": "Baking & Cooking Class",
+      "icon": "🍪",
+      "category": "create",
+      "keywords": [
+        "baking",
+        "cooking",
+        "bake"
+      ],
+      "summary": "Hands-on baking and cooking, plus the best part: tasting!",
+      "whatHappens": "Residents help measure, mix, and decorate simple recipes. Familiar smells and tasks often bring back memories of family kitchens.",
+      "benefits": [
+        "Familiar, meaningful tasks build confidence and a sense of purpose",
+        "Measuring and following steps engage memory, sequencing, and attention",
+        "Scent and taste are powerful memory triggers",
+        "Mixing, rolling, and decorating practise hand dexterity"
+      ],
+      "familyTip": "Share a family recipe. The team may be able to make it with the group!",
+      "sources": [
+        "cochrane-cst",
+        "cochrane-reminiscence"
+      ]
+    },
+    {
+      "key": "spiritual",
+      "name": "Faith Services",
+      "icon": "🕊️",
+      "category": "spirit",
+      "keywords": [
+        "mass",
+        "church",
+        "service",
+        "worship",
+        "prayer",
+        "chapel"
+      ],
+      "summary": "Visiting clergy lead Catholic Mass, Anglican services, and other faith gatherings.",
+      "whatHappens": "Clergy from the community hold services on-site so residents can continue practising their faith traditions.",
+      "benefits": [
+        "Continuity with lifelong faith practices supports identity and comfort",
+        "Religious and spiritual involvement is associated with better coping, wellbeing, and lower rates of depression in many studies",
+        "Services offer community and connection with others who share their beliefs"
+      ],
+      "familyTip": "Let the team know your loved one's faith tradition and whether they would like to attend services.",
+      "sources": [
+        "koenig-spirituality"
+      ]
+    },
+    {
+      "key": "outing",
+      "name": "Outings & Bus Trips",
+      "icon": "🚌",
+      "category": "connect",
+      "keywords": [
+        "outing",
+        "bus trip",
+        "trip",
+        "excursion"
+      ],
+      "summary": "Accessible bus trips into the community: parks, shopping, scenic drives, and events.",
+      "whatHappens": "Residents ride the accessible bus with staff and volunteers to community destinations, from scenic drives and parks to restaurants and seasonal events.",
+      "benefits": [
+        "Keeps residents connected to the wider community beyond the care home",
+        "Fresh air, new scenery, and light walking support mood and physical activity",
+        "Gives residents something exciting to look forward to and talk about afterwards"
+      ],
+      "familyTip": "Outings often need extra volunteer helpers. Families are sometimes welcome to join!",
+      "sources": [
+        "who-loneliness",
+        "who-pa"
+      ]
+    },
+    {
+      "key": "other",
+      "name": "Special Event",
+      "icon": "⭐",
+      "category": "connect",
+      "keywords": [],
+      "summary": "Holiday celebrations, special guests, and one-of-a-kind events.",
+      "whatHappens": "Seasonal parties, cultural celebrations, guest performers, and other special events throughout the year.",
+      "benefits": [
+        "Marks the seasons and holidays, helping residents stay oriented to the time of year",
+        "Celebrations bring residents, families, and staff together",
+        "Cultural events honour the diverse backgrounds of residents"
+      ],
+      "familyTip": "Special events are a great time for family to visit and join in.",
+      "sources": [
+        "nasem-loneliness"
+      ]
+    }
+  ]
+}
